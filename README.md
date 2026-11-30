@@ -11,7 +11,12 @@ npm run build     # production build → dist/
 npm run preview   # serve the production build
 ```
 
-`dist/` is a fully static site — deploy it to Vercel, Netlify, GitHub Pages, Cloudflare Pages or any static host.
+`dist/` is a fully static site.
+
+### Deploy (GitHub Pages)
+
+Every push to `main` builds the site and publishes it to **https://babu-ios.github.io/portfolio/** via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+One-time setup: on GitHub, open the repo → **Settings → Pages → Build and deployment → Source: GitHub Actions**. You can also re-run a deploy from the **Actions** tab (“Deploy to GitHub Pages” → *Run workflow*).
 
 ## Editing content
 
