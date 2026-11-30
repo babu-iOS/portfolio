@@ -1,0 +1,125 @@
+/* Generated: Xcode-inspired themes. Each theme scopes to any element with data-xc. */
+
+/* Default (Dark) */
+:root, [data-xc="default-dark"] {
+  --bg: 20 20 24;
+  --bg2: 26 26 31;
+  --card: 31 31 36;
+  --fg: 245 245 247;
+  --muted: 161 161 170;
+  --accent: 10 132 255;
+  --a1: 93 216 255;
+  --a3: 161 103 230;
+  --a4: 252 95 163;
+  --sx-bg: 31 31 36;
+  --sx-plain: 223 223 224;
+  --sx-kw: 252 95 163;
+  --sx-str: 252 106 93;
+  --sx-cmt: 108 121 134;
+  --sx-num: 208 191 105;
+  --sx-type: 93 216 255;
+  --sx-type2: 208 168 255;
+  --sx-fn: 103 183 164;
+  --sx-attr: 191 133 85;
+  --sx-pre: 253 143 63;
+  --sx-sel: 81 91 112;
+  --sx-cur: 37 38 44;
+  --sx-gutter: 116 116 120;
+  --line: 255 255 255;
+  --line-a: 0.09;
+  --grid-a: 0.035;
+  color-scheme: dark;
+}
+
+/* Default (Light) */
+[data-xc="default-light"] {
+  --bg: 245 245 247;
+  --bg2: 255 255 255;
+  --card: 255 255 255;
+  --fg: 29 29 31;
+  --muted: 92 92 102;
+  --accent: 0 113 227;
+  --a1: 11 143 216;
+  --a3: 108 54 169;
+  --a4: 155 35 147;
+  --sx-bg: 255 255 255;
+  --sx-plain: 38 38 38;
+  --sx-kw: 155 35 147;
+  --sx-str: 196 26 22;
+  --sx-cmt: 93 108 121;
+  --sx-num: 28 0 207;
+  --sx-type: 11 79 121;
+  --sx-type2: 57 0 160;
+  --sx-fn: 50 109 116;
+  --sx-attr: 129 95 3;
+  --sx-pre: 100 56 32;
+  --sx-sel: 164 205 255;
+  --sx-cur: 238 245 255;
+  --sx-gutter: 166 166 166;
+  --line: 0 0 0;
+  --line-a: 0.09;
+  --grid-a: 0.05;
+  color-scheme: light;
+}
+
+/* Midnight */
+[data-xc="midnight"] {
+  --bg: 0 0 0;
+  --bg2: 7 7 10;
+  --card: 14 14 18;
+  --fg: 255 255 255;
+  --muted: 154 154 163;
+  --accent: 10 140 230;
+  --a1: 35 255 131;
+  --a3: 120 109 255;
+  --a4: 211 24 149;
+  --sx-bg: 0 0 0;
+  --sx-plain: 255 255 255;
+  --sx-kw: 211 24 149;
+  --sx-str: 255 44 56;
+  --sx-cmt: 65 204 69;
+  --sx-num: 120 109 255;
+  --sx-type: 0 160 255;
+  --sx-type2: 35 255 131;
+  --sx-fn: 0 160 190;
+  --sx-attr: 210 143 90;
+  --sx-pre: 210 143 90;
+  --sx-sel: 51 58 74;
+  --sx-cur: 18 18 20;
+  --sx-gutter: 90 90 95;
+  --line: 255 255 255;
+  --line-a: 0.09;
+  --grid-a: 0.035;
+  color-scheme: dark;
+}
+
+/* Sunset */
+[data-xc="sunset"] {
+  --bg: 250 244 223;
+  --bg2: 255 252 235;
+  --card: 255 252 229;
+  --fg: 43 33 24;
+  --muted: 110 94 75;
+  --accent: 194 78 8;
+  --a1: 232 147 31;
+  --a3: 41 66 119;
+  --a4: 223 7 0;
+  --sx-bg: 255 252 229;
+  --sx-plain: 0 0 0;
+  --sx-kw: 41 66 119;
+  --sx-str: 223 7 0;
+  --sx-cmt: 195 116 28;
+  --sx-num: 41 66 119;
+  --sx-type: 71 106 151;
+  --sx-type2: 90 127 174;
+  --sx-fn: 58 95 143;
+  --sx-attr: 160 82 45;
+  --sx-pre: 160 82 45;
+  --sx-sel: 255 215 161;
+  --sx-cur: 255 244 198;
+  --sx-gutter: 184 165 125;
+  --line: 0 0 0;
+  --line-a: 0.09;
+  --grid-a: 0.05;
+  color-scheme: light;
+}
